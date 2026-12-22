@@ -1,0 +1,17 @@
+{
+  "endpoints": [
+    {"method": "GET", "path": "/orders"},
+    {"method": "POST", "path": "/orders"},
+    {"method": "GET", "path": "/orders/{id}"}
+  ],
+  "schemas": {
+    "Order": {
+      "required": ["id", "total", "currency"],
+      "properties": {
+        "id": {"type": "string"},
+        "total": {"type": "number"},
+        "currency": {"type": "string"}
+      }
+    }
+  }
+}

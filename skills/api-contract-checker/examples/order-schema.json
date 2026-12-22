@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["id", "total"],
+  "properties": {
+    "id": {"type": "string"},
+    "total": {"type": "number"},
+    "currency": {"type": "string", "enum": ["USD", "PKR", "AED"]},
+    "items": {"type": "array", "items": {
+      "type": "object", "required": ["sku", "qty"],
+      "properties": {"sku": {"type": "string"}, "qty": {"type": "integer"}}}}
+  }
+}
