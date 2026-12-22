@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "service": "sample-service",
+      "environment": "sample-environment",
+      "deploys_week": "sample-deploys_week",
+      "error_rate": "sample-error_rate",
+      "mttr": 10,
+      "change_failure_rate": 10,
+      "uptime": 10,
+      "notes": "service review 3 items, watch alert fatigue"
+    },
+    {
+      "service": "sample-2",
+      "environment": "sample-environment",
+      "deploys_week": "sample-deploys_week",
+      "error_rate": "sample-error_rate",
+      "mttr": 10,
+      "change_failure_rate": 10,
+      "uptime": 10,
+      "notes": "service review 3 items, watch alert fatigue"
+    }
+  ],
+  "compare_records": [
+    {
+      "service": "sample-service",
+      "environment": "sample-environment",
+      "deploys_week": "sample-deploys_week",
+      "error_rate": "sample-error_rate",
+      "mttr": 10,
+      "change_failure_rate": 10,
+      "uptime": 10,
+      "notes": "service review 3 items, watch alert fatigue"
+    }
+  ]
+}

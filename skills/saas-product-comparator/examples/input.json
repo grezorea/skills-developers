@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "account": "sample-account",
+      "plan": "sample-plan",
+      "seats": "sample-seats",
+      "renewal_at": "2026-12-23",
+      "nrr": 10,
+      "activation_rate": 10,
+      "support_tickets": 10,
+      "notes": "customer account review 3 items, watch churn signal"
+    },
+    {
+      "account": "sample-2",
+      "plan": "sample-plan",
+      "seats": "sample-seats",
+      "renewal_at": "2026-12-23",
+      "nrr": 10,
+      "activation_rate": 10,
+      "support_tickets": 10,
+      "notes": "customer account review 3 items, watch churn signal"
+    }
+  ],
+  "compare_records": [
+    {
+      "account": "sample-account",
+      "plan": "sample-plan",
+      "seats": "sample-seats",
+      "renewal_at": "2026-12-23",
+      "nrr": 10,
+      "activation_rate": 10,
+      "support_tickets": 10,
+      "notes": "customer account review 3 items, watch churn signal"
+    }
+  ]
+}

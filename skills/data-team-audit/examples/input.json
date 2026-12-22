@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "dataset": "sample-dataset",
+      "owner": "sample-owner",
+      "freshness_hours": "sample-freshness_hours",
+      "rows": "sample-rows",
+      "freshness": 10,
+      "null_rate": 10,
+      "schema_drift": 10,
+      "notes": "dataset review 3 items, watch stale pipeline"
+    },
+    {
+      "dataset": "sample-2",
+      "owner": "sample-owner",
+      "freshness_hours": "sample-freshness_hours",
+      "rows": "sample-rows",
+      "freshness": 10,
+      "null_rate": 10,
+      "schema_drift": 10,
+      "notes": "dataset review 3 items, watch stale pipeline"
+    }
+  ],
+  "compare_records": [
+    {
+      "dataset": "sample-dataset",
+      "owner": "sample-owner",
+      "freshness_hours": "sample-freshness_hours",
+      "rows": "sample-rows",
+      "freshness": 10,
+      "null_rate": 10,
+      "schema_drift": 10,
+      "notes": "dataset review 3 items, watch stale pipeline"
+    }
+  ]
+}

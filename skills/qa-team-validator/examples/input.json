@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "suite": "sample-suite",
+      "cases": "sample-cases",
+      "pass_rate": "sample-pass_rate",
+      "flaky_rate": 10,
+      "coverage": 10,
+      "escape_rate": 10,
+      "notes": "test suite review 3 items, watch flaky tests"
+    },
+    {
+      "suite": "sample-2",
+      "cases": "sample-cases",
+      "pass_rate": "sample-pass_rate",
+      "flaky_rate": 10,
+      "coverage": 10,
+      "escape_rate": 10,
+      "notes": "test suite review 3 items, watch flaky tests"
+    }
+  ],
+  "compare_records": [
+    {
+      "suite": "sample-suite",
+      "cases": "sample-cases",
+      "pass_rate": "sample-pass_rate",
+      "flaky_rate": 10,
+      "coverage": 10,
+      "escape_rate": 10,
+      "notes": "test suite review 3 items, watch flaky tests"
+    }
+  ]
+}

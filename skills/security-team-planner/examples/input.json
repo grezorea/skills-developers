@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "finding": "sample-finding",
+      "severity": "sample-severity",
+      "asset": "sample-asset",
+      "due": "2026-12-23",
+      "open_critical": 10,
+      "mean_time_fix": 10,
+      "repeat_findings": 10,
+      "notes": "finding review 3 items, watch unpatched critical"
+    },
+    {
+      "finding": "sample-2",
+      "severity": "sample-severity",
+      "asset": "sample-asset",
+      "due": "2026-12-23",
+      "open_critical": 10,
+      "mean_time_fix": 10,
+      "repeat_findings": 10,
+      "notes": "finding review 3 items, watch unpatched critical"
+    }
+  ],
+  "compare_records": [
+    {
+      "finding": "sample-finding",
+      "severity": "sample-severity",
+      "asset": "sample-asset",
+      "due": "2026-12-23",
+      "open_critical": 10,
+      "mean_time_fix": 10,
+      "repeat_findings": 10,
+      "notes": "finding review 3 items, watch unpatched critical"
+    }
+  ]
+}

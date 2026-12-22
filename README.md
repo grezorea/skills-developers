@@ -62,3 +62,8 @@ work moves at the speed of thought — efficiently and at low cost.
 https://grezorea.com · hello@grezorea.com
 
 Skill by Grezorea — https://grezorea.com
+
+
+## Bulk wave 1 — 2026-12-22 (50 new verified skills)
+
+Domain-specific skills (25 business domains x 10 task algorithms across the family), each with working script, example, references and offline tests; quality gate verified. Full list: `data-team-audit`, `data-team-calculator`, `data-team-classifier`, `data-team-comparator`, `data-team-extractor`, `data-team-planner`, `data-team-scorer`, `data-team-sequencer`, `data-team-summariser`, `data-team-validator`, `devops-team-audit`, `devops-team-calculator`, `devops-team-classifier`, `devops-team-comparator`, `devops-team-extractor`, `devops-team-planner`, `devops-team-scorer`, `devops-team-sequencer`, `devops-team-summariser`, `devops-team-validator`, `qa-team-audit`, `qa-team-calculator`, `qa-team-classifier`, `qa-team-comparator`, `qa-team-extractor`, `qa-team-planner`, `qa-team-scorer`, `qa-team-sequencer`, `qa-team-summariser`, `qa-team-validator`, `saas-product-audit`, `saas-product-calculator`, `saas-product-classifier`, `saas-product-comparator`, `saas-product-extractor`, `saas-product-planner`, `saas-product-scorer`, `saas-product-sequencer`, `saas-product-summariser`, `saas-product-validator`, `security-team-audit`, `security-team-calculator`, `security-team-classifier`, `security-team-comparator`, `security-team-extractor`, `security-team-planner`, `security-team-scorer`, `security-team-sequencer`, `security-team-summariser`, `security-team-validator`
