@@ -1,7 +1,59 @@
 # Qa Team Scorer
 
-Score and rank records with explained points for a QA team (test suite records: suite, cases, pass_rate, flaky_rate), tracking coverage, flaky_rate, escape_rate and watching flaky tests / untested release. Use when a QA team team needs this scorer done from exported records. Offline, approval-gated, never invents missing data.
+Score and rank records with explained points for a QA team, from exported test suite
+records. A suite people ignore protects nothing: flaky rate destroys trust in red builds, and escaped defects measure what the suite actually missed. Output: weighted 0-100 score: completeness, metric health, risk penalty, with reasons a human can audit.
 
-Run: `python3 scripts/tool.py examples/input.json` · Tests: `python3 -m unittest discover -s tests`
+## Purpose
+Turn a raw test suite export into a decision-ready score without
+inventing data: completeness, QA team domain rules and risk phrases
+(flaky tests; untested release) are checked explicitly, and anything missing is
+reported as missing.
 
-Provenance: original Grezorea, clean-room. Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.
+## Inputs
+JSON file: a list of records, or `{"records": [...],
+"compare_records": [...]}` (compare set used by the comparator).
+Required per record: `suite`, `cases`, `pass_rate`, `flaky_rate`.
+Metrics read when present: `coverage`, `flaky_rate`, `escape_rate`.
+Optional: `notes` (free text), `owner`. See `references/field-guide.md`.
+
+## Run
+```bash
+python3 scripts/tool.py examples/input.json
+python3 scripts/tool.py examples/edge.json --out result.json
+python3 -m unittest discover -s tests -v
+```
+
+## Output
+Structured JSON: skill/domain/entity, records_in, the score result with
+per-record reasons, duplicate `suite` keys where relevant, and the
+guardrails. Exit code 2 with a clear error on invalid JSON/shape.
+
+## Domain checks
+- `suite_type_vocabulary` — suite_type must be unit/integration/e2e/contract/performance/security
+- `pass_rate_band` — pass rate below breach means the build signal is red by default
+- `flaky_band` — flaky rate above breach means failures get re-run instead of fixed
+- `coverage_band` — coverage below breach floor leaves whole paths untested
+- `escape_band` — escape rate above breach means defects reach users despite the suite
+- `cases_sanity` — a suite with zero cases tests nothing and must not gate a release
+- `pass_flaky_consistency` — pass_rate plus flaky_rate above 100% is an export inconsistency
+
+## Example
+`examples/input.json` holds three realistic test suite records (clean,
+watch and blocked) plus a compare set; `examples/edge.json` holds missing
+fields, wrong types, an unknown vocabulary value, a non-object row and a
+duplicate key. Run both before trusting the skill on real data.
+
+## Limitations
+- Rules encode common QA team practice, not your firm's policy:
+  tune `config.json` thresholds and re-run tests before production use.
+- Risk-phrase detection is literal text matching, not judgement.
+- It never sends, publishes, charges or messages; approval stays human.
+
+## Layout
+`SKILL.md` (agent instructions), `scripts/tool.py` (CLI),
+`scripts/domain.py` (QA team rule pack), `scripts/engine.py`
+(score logic), `references/` (method + field guide), `examples/`
+(normal + edge), `tests/` (normal/edge/invalid), `config.json` (thresholds).
+
+## License
+Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.

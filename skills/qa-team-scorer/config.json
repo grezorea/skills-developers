@@ -1,0 +1,35 @@
+{
+  "skill": "qa-team-scorer",
+  "domain": "QA team",
+  "algorithm": "score",
+  "thresholds": {
+    "pass_rate_watch": 0.95,
+    "pass_rate_breach": 0.85,
+    "flaky_watch": 0.02,
+    "flaky_breach": 0.05,
+    "coverage_watch": 0.7,
+    "coverage_breach": 0.5,
+    "escape_watch": 0.02,
+    "escape_breach": 0.05
+  },
+  "weights": {
+    "completeness": 45,
+    "metrics": 40,
+    "risk": 15
+  },
+  "required": [
+    "suite",
+    "cases",
+    "pass_rate",
+    "flaky_rate"
+  ],
+  "metrics": [
+    "coverage",
+    "flaky_rate",
+    "escape_rate"
+  ],
+  "risks": [
+    "flaky tests",
+    "untested release"
+  ]
+}

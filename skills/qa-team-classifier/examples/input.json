@@ -1,33 +1,59 @@
 {
   "records": [
     {
-      "suite": "sample-suite",
-      "cases": "sample-cases",
-      "pass_rate": "sample-pass_rate",
-      "flaky_rate": 10,
-      "coverage": 10,
-      "escape_rate": 10,
-      "notes": "test suite review 3 items, watch flaky tests"
+      "suite": "checkout-e2e",
+      "area": "checkout",
+      "suite_type": "e2e",
+      "cases": 420,
+      "pass_rate": 0.99,
+      "flaky_rate": 0.005,
+      "coverage": 0.86,
+      "escape_rate": 0.005,
+      "notes": "420 cases, nightly run green"
     },
     {
-      "suite": "sample-2",
-      "cases": "sample-cases",
-      "pass_rate": "sample-pass_rate",
-      "flaky_rate": 10,
-      "coverage": 10,
-      "escape_rate": 10,
-      "notes": "test suite review 3 items, watch flaky tests"
+      "suite": "payments-integration",
+      "area": "payments",
+      "suite_type": "integration",
+      "cases": 60,
+      "pass_rate": 0.78,
+      "flaky_rate": 0.09,
+      "coverage": 0.41,
+      "escape_rate": 0.08,
+      "notes": "flaky tests re-run three times, untested release went out"
+    },
+    {
+      "suite": "search-unit",
+      "area": "search",
+      "suite_type": "unit",
+      "cases": 980,
+      "pass_rate": 0.92,
+      "flaky_rate": 0.03,
+      "coverage": 0.65,
+      "escape_rate": 0.03,
+      "notes": "coverage drive planned for ranking module"
     }
   ],
   "compare_records": [
     {
-      "suite": "sample-suite",
-      "cases": "sample-cases",
-      "pass_rate": "sample-pass_rate",
-      "flaky_rate": 10,
-      "coverage": 10,
-      "escape_rate": 10,
-      "notes": "test suite review 3 items, watch flaky tests"
+      "suite": "checkout-e2e",
+      "area": "checkout",
+      "suite_type": "e2e",
+      "cases": 405,
+      "pass_rate": 0.98,
+      "flaky_rate": 0.008,
+      "coverage": 0.84,
+      "escape_rate": 0.007
+    },
+    {
+      "suite": "auth-contract",
+      "area": "auth",
+      "suite_type": "contract",
+      "cases": 140,
+      "pass_rate": 1.0,
+      "flaky_rate": 0.0,
+      "coverage": 0.78,
+      "escape_rate": 0.0
     }
   ]
 }

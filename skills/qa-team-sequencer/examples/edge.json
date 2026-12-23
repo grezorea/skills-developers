@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "suite": "edge-suite",
+      "area": "",
+      "suite_type": "manual-ish",
+      "cases": "lots",
+      "pass_rate": "mostly",
+      "flaky_rate": null,
+      "coverage": [],
+      "escape_rate": "few",
+      "notes": "vague export"
+    },
+    {
+      "cases": 0,
+      "pass_rate": 0.5,
+      "flaky_rate": 60,
+      "coverage": 30,
+      "escape_rate": 12
+    },
+    "not-an-object",
+    {
+      "suite": "checkout-e2e",
+      "area": "checkout",
+      "suite_type": "e2e",
+      "cases": 420,
+      "pass_rate": 0.99,
+      "flaky_rate": 0.005,
+      "coverage": 0.86,
+      "escape_rate": 0.005
+    },
+    {
+      "suite": "checkout-e2e",
+      "area": "checkout",
+      "suite_type": "e2e",
+      "cases": 420,
+      "pass_rate": 0.99,
+      "flaky_rate": 0.005,
+      "coverage": 0.86,
+      "escape_rate": 0.005
+    }
+  ],
+  "compare_records": []
+}
