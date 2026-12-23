@@ -1,36 +1,57 @@
 {
   "records": [
     {
-      "dataset": "sample-dataset",
-      "owner": "sample-owner",
-      "freshness_hours": "sample-freshness_hours",
-      "rows": "sample-rows",
-      "freshness": 10,
-      "null_rate": 10,
-      "schema_drift": 10,
-      "notes": "dataset review 3 items, watch stale pipeline"
+      "dataset": "orders_daily",
+      "owner": "analytics",
+      "freshness_hours": 3,
+      "rows": 128400,
+      "freshness": 3,
+      "null_rate": 0.01,
+      "schema_drift": 0,
+      "pii_class": "internal",
+      "notes": "nightly load clean, 128400 rows"
     },
     {
-      "dataset": "sample-2",
-      "owner": "sample-owner",
-      "freshness_hours": "sample-freshness_hours",
-      "rows": "sample-rows",
-      "freshness": 10,
-      "null_rate": 10,
-      "schema_drift": 10,
-      "notes": "dataset review 3 items, watch stale pipeline"
+      "dataset": "customers_export",
+      "owner": "growth",
+      "freshness_hours": 96,
+      "rows": 0,
+      "freshness": 96,
+      "null_rate": 0.31,
+      "schema_drift": 4,
+      "pii_class": "restricted",
+      "notes": "stale pipeline since Friday, pii exposure risk in export"
+    },
+    {
+      "dataset": "product_catalog",
+      "owner": "analytics",
+      "freshness_hours": 30,
+      "rows": 8420,
+      "freshness": 30,
+      "null_rate": 0.08,
+      "schema_drift": 1,
+      "pii_class": "none",
+      "notes": "one new column from source, contract update pending"
     }
   ],
   "compare_records": [
     {
-      "dataset": "sample-dataset",
-      "owner": "sample-owner",
-      "freshness_hours": "sample-freshness_hours",
-      "rows": "sample-rows",
-      "freshness": 10,
-      "null_rate": 10,
-      "schema_drift": 10,
-      "notes": "dataset review 3 items, watch stale pipeline"
+      "dataset": "orders_daily",
+      "owner": "analytics",
+      "freshness_hours": 5,
+      "rows": 127900,
+      "freshness": 5,
+      "null_rate": 0.02,
+      "schema_drift": 0
+    },
+    {
+      "dataset": "refunds_daily",
+      "owner": "finance-data",
+      "freshness_hours": 2,
+      "rows": 1930,
+      "freshness": 2,
+      "null_rate": 0.0,
+      "schema_drift": 0
     }
   ]
 }

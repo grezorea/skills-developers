@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "dataset": "edge_dataset",
+      "owner": "",
+      "freshness_hours": "recent",
+      "rows": null,
+      "freshness": 10,
+      "null_rate": "low",
+      "schema_drift": [],
+      "pii_class": "secret-ish",
+      "notes": "vague export"
+    },
+    {
+      "owner": "orphan",
+      "freshness_hours": -5,
+      "rows": -10,
+      "null_rate": 45,
+      "schema_drift": 9
+    },
+    "not-an-object",
+    {
+      "dataset": "orders_daily",
+      "owner": "analytics",
+      "freshness_hours": 3,
+      "rows": 128400,
+      "freshness": 3,
+      "null_rate": 0.01,
+      "schema_drift": 0
+    },
+    {
+      "dataset": "orders_daily",
+      "owner": "analytics",
+      "freshness_hours": 3,
+      "rows": 128400,
+      "freshness": 3,
+      "null_rate": 0.01,
+      "schema_drift": 0
+    }
+  ],
+  "compare_records": []
+}

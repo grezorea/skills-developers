@@ -1,0 +1,33 @@
+{
+  "skill": "data-team-calculator",
+  "domain": "data team",
+  "algorithm": "calculate",
+  "thresholds": {
+    "freshness_watch_hours": 24,
+    "freshness_breach_hours": 72,
+    "null_rate_watch": 0.05,
+    "null_rate_breach": 0.2,
+    "schema_drift_watch": 1,
+    "schema_drift_breach": 3
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "dataset",
+    "owner",
+    "freshness_hours",
+    "rows"
+  ],
+  "metrics": [
+    "freshness",
+    "null_rate",
+    "schema_drift"
+  ],
+  "risks": [
+    "stale pipeline",
+    "pii exposure"
+  ]
+}
