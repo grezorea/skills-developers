@@ -1,0 +1,49 @@
+{
+  "records": [
+    {
+      "finding": "SEC-EDGE",
+      "severity": "urgent-ish",
+      "asset": "",
+      "due": "soon",
+      "status": "pending?",
+      "open_critical": "several",
+      "mean_time_fix": null,
+      "repeat_findings": [],
+      "notes": "vague export"
+    },
+    {
+      "severity": "critical",
+      "asset": "auth-service",
+      "due": "2026-11-01",
+      "status": "accepted-risk",
+      "days_overdue": 50,
+      "open_critical": 9,
+      "mean_time_fix": 200,
+      "repeat_findings": 8
+    },
+    "not-an-object",
+    {
+      "finding": "SEC-1001",
+      "severity": "medium",
+      "asset": "vpn-gateway",
+      "due": "2027-01-15",
+      "status": "resolved",
+      "days_overdue": 0,
+      "open_critical": 0,
+      "mean_time_fix": 12,
+      "repeat_findings": 0
+    },
+    {
+      "finding": "SEC-1001",
+      "severity": "medium",
+      "asset": "vpn-gateway",
+      "due": "2027-01-15",
+      "status": "resolved",
+      "days_overdue": 0,
+      "open_critical": 0,
+      "mean_time_fix": 12,
+      "repeat_findings": 0
+    }
+  ],
+  "compare_records": []
+}

@@ -1,36 +1,64 @@
 {
   "records": [
     {
-      "finding": "sample-finding",
-      "severity": "sample-severity",
-      "asset": "sample-asset",
-      "due": "2026-12-23",
-      "open_critical": 10,
-      "mean_time_fix": 10,
-      "repeat_findings": 10,
-      "notes": "finding review 3 items, watch unpatched critical"
+      "finding": "SEC-1001",
+      "severity": "medium",
+      "asset": "vpn-gateway",
+      "due": "2027-01-15",
+      "status": "resolved",
+      "days_overdue": 0,
+      "open_critical": 0,
+      "mean_time_fix": 12,
+      "repeat_findings": 0,
+      "notes": "patched and rescanned clean"
     },
     {
-      "finding": "sample-2",
-      "severity": "sample-severity",
-      "asset": "sample-asset",
-      "due": "2026-12-23",
-      "open_critical": 10,
-      "mean_time_fix": 10,
-      "repeat_findings": 10,
-      "notes": "finding review 3 items, watch unpatched critical"
+      "finding": "SEC-1002",
+      "severity": "critical",
+      "asset": "payments-db",
+      "due": "2026-12-01",
+      "status": "open",
+      "days_overdue": 21,
+      "open_critical": 7,
+      "mean_time_fix": 120,
+      "repeat_findings": 6,
+      "notes": "unpatched critical on database, access overreach in admin group"
+    },
+    {
+      "finding": "SEC-1003",
+      "severity": "high",
+      "asset": "ci-runner",
+      "due": "2027-01-05",
+      "status": "in-progress",
+      "days_overdue": 0,
+      "open_critical": 2,
+      "mean_time_fix": 45,
+      "repeat_findings": 3,
+      "notes": "patch window booked with platform team"
     }
   ],
   "compare_records": [
     {
-      "finding": "sample-finding",
-      "severity": "sample-severity",
-      "asset": "sample-asset",
-      "due": "2026-12-23",
-      "open_critical": 10,
+      "finding": "SEC-1001",
+      "severity": "medium",
+      "asset": "vpn-gateway",
+      "due": "2027-01-15",
+      "status": "in-progress",
+      "days_overdue": 0,
+      "open_critical": 1,
+      "mean_time_fix": 18,
+      "repeat_findings": 1
+    },
+    {
+      "finding": "SEC-1004",
+      "severity": "low",
+      "asset": "marketing-site",
+      "due": "2027-02-01",
+      "status": "open",
+      "days_overdue": 0,
+      "open_critical": 0,
       "mean_time_fix": 10,
-      "repeat_findings": 10,
-      "notes": "finding review 3 items, watch unpatched critical"
+      "repeat_findings": 0
     }
   ]
 }

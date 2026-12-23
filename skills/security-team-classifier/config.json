@@ -1,0 +1,33 @@
+{
+  "skill": "security-team-classifier",
+  "domain": "security team",
+  "algorithm": "classify",
+  "thresholds": {
+    "open_critical_watch": 1,
+    "open_critical_breach": 5,
+    "mean_time_fix_watch_days": 30,
+    "mean_time_fix_breach_days": 90,
+    "repeat_watch": 2,
+    "repeat_breach": 5
+  },
+  "weights": {
+    "completeness": 50,
+    "metrics": 20,
+    "risk": 30
+  },
+  "required": [
+    "finding",
+    "severity",
+    "asset",
+    "due"
+  ],
+  "metrics": [
+    "open_critical",
+    "mean_time_fix",
+    "repeat_findings"
+  ],
+  "risks": [
+    "unpatched critical",
+    "access overreach"
+  ]
+}
