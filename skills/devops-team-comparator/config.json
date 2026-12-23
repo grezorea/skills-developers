@@ -1,0 +1,35 @@
+{
+  "skill": "devops-team-comparator",
+  "domain": "DevOps team",
+  "algorithm": "compare",
+  "thresholds": {
+    "error_rate_watch": 0.01,
+    "error_rate_breach": 0.05,
+    "mttr_watch_minutes": 60,
+    "mttr_breach_minutes": 240,
+    "change_failure_watch": 0.15,
+    "change_failure_breach": 0.3,
+    "uptime_watch": 0.995,
+    "uptime_breach": 0.99
+  },
+  "weights": {
+    "completeness": 40,
+    "metrics": 40,
+    "risk": 20
+  },
+  "required": [
+    "service",
+    "environment",
+    "deploys_week",
+    "error_rate"
+  ],
+  "metrics": [
+    "mttr",
+    "change_failure_rate",
+    "uptime"
+  ],
+  "risks": [
+    "alert fatigue",
+    "rollback missing"
+  ]
+}

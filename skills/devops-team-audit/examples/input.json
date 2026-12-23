@@ -1,36 +1,57 @@
 {
   "records": [
     {
-      "service": "sample-service",
-      "environment": "sample-environment",
-      "deploys_week": "sample-deploys_week",
-      "error_rate": "sample-error_rate",
-      "mttr": 10,
-      "change_failure_rate": 10,
-      "uptime": 10,
-      "notes": "service review 3 items, watch alert fatigue"
+      "service": "checkout-api",
+      "environment": "production",
+      "deploys_week": 12,
+      "error_rate": 0.002,
+      "mttr": 35,
+      "change_failure_rate": 0.08,
+      "uptime": 0.999,
+      "rollback_plan": "tested",
+      "notes": "12 deploys this week, error budget healthy"
     },
     {
-      "service": "sample-2",
-      "environment": "sample-environment",
-      "deploys_week": "sample-deploys_week",
-      "error_rate": "sample-error_rate",
-      "mttr": 10,
-      "change_failure_rate": 10,
-      "uptime": 10,
-      "notes": "service review 3 items, watch alert fatigue"
+      "service": "billing-worker",
+      "environment": "production",
+      "deploys_week": 4,
+      "error_rate": 0.07,
+      "mttr": 320,
+      "change_failure_rate": 0.38,
+      "uptime": 0.985,
+      "notes": "alert fatigue on the rota, rollback missing for last release"
+    },
+    {
+      "service": "search-api",
+      "environment": "staging",
+      "deploys_week": 20,
+      "error_rate": 0.02,
+      "mttr": 90,
+      "change_failure_rate": 0.2,
+      "uptime": 0.993,
+      "notes": "staging soak test running"
     }
   ],
   "compare_records": [
     {
-      "service": "sample-service",
-      "environment": "sample-environment",
-      "deploys_week": "sample-deploys_week",
-      "error_rate": "sample-error_rate",
-      "mttr": 10,
-      "change_failure_rate": 10,
-      "uptime": 10,
-      "notes": "service review 3 items, watch alert fatigue"
+      "service": "checkout-api",
+      "environment": "production",
+      "deploys_week": 10,
+      "error_rate": 0.003,
+      "mttr": 40,
+      "change_failure_rate": 0.1,
+      "uptime": 0.998,
+      "rollback_plan": "tested"
+    },
+    {
+      "service": "notify-api",
+      "environment": "production",
+      "deploys_week": 6,
+      "error_rate": 0.001,
+      "mttr": 25,
+      "change_failure_rate": 0.05,
+      "uptime": 0.9995,
+      "rollback_plan": "documented"
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "service": "edge-service",
+      "environment": "prod-ish",
+      "deploys_week": "many",
+      "error_rate": "low",
+      "mttr": null,
+      "change_failure_rate": [],
+      "uptime": "high",
+      "notes": "unknown environment exported"
+    },
+    {
+      "environment": "production",
+      "deploys_week": -2,
+      "error_rate": 9,
+      "mttr": 600,
+      "change_failure_rate": 55,
+      "uptime": 90
+    },
+    "not-an-object",
+    {
+      "service": "checkout-api",
+      "environment": "production",
+      "deploys_week": 12,
+      "error_rate": 0.002,
+      "mttr": 35,
+      "change_failure_rate": 0.08,
+      "uptime": 0.999,
+      "rollback_plan": "tested"
+    },
+    {
+      "service": "checkout-api",
+      "environment": "production",
+      "deploys_week": 12,
+      "error_rate": 0.002,
+      "mttr": 35,
+      "change_failure_rate": 0.08,
+      "uptime": 0.999,
+      "rollback_plan": "tested"
+    }
+  ],
+  "compare_records": []
+}
