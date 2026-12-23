@@ -1,0 +1,47 @@
+{
+  "records": [
+    {
+      "account": "edge-account",
+      "plan": "pro-ish",
+      "seats": "many",
+      "renewal_at": "next quarter",
+      "nrr": "growing",
+      "activation_rate": null,
+      "support_tickets": [],
+      "notes": "vague export"
+    },
+    {
+      "plan": "growth",
+      "seats": 0,
+      "renewal_at": "2026-11-01",
+      "days_to_renewal": -30,
+      "nrr": 70,
+      "activation_rate": 20,
+      "support_tickets": 40
+    },
+    "not-an-object",
+    {
+      "account": "acme-retail",
+      "plan": "growth",
+      "seats": 40,
+      "active_seats": 36,
+      "renewal_at": "2027-04-15",
+      "days_to_renewal": 120,
+      "nrr": 1.12,
+      "activation_rate": 0.82,
+      "support_tickets": 2
+    },
+    {
+      "account": "acme-retail",
+      "plan": "growth",
+      "seats": 40,
+      "active_seats": 36,
+      "renewal_at": "2027-04-15",
+      "days_to_renewal": 120,
+      "nrr": 1.12,
+      "activation_rate": 0.82,
+      "support_tickets": 2
+    }
+  ],
+  "compare_records": []
+}

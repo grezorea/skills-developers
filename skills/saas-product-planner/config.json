@@ -1,0 +1,35 @@
+{
+  "skill": "saas-product-planner",
+  "domain": "SaaS product",
+  "algorithm": "plan",
+  "thresholds": {
+    "nrr_watch": 1.0,
+    "nrr_breach": 0.9,
+    "activation_watch": 0.6,
+    "activation_breach": 0.4,
+    "tickets_watch": 5,
+    "tickets_breach": 15,
+    "seat_utilisation_floor": 0.5,
+    "renewal_watch_days": 30
+  },
+  "weights": {
+    "completeness": 30,
+    "metrics": 30,
+    "risk": 40
+  },
+  "required": [
+    "account",
+    "plan",
+    "seats",
+    "renewal_at"
+  ],
+  "metrics": [
+    "nrr",
+    "activation_rate",
+    "support_tickets"
+  ],
+  "risks": [
+    "churn signal",
+    "seat waste"
+  ]
+}

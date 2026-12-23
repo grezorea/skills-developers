@@ -1,25 +1,58 @@
 ---
 name: saas-product-audit
-description: Audit records against required fields and risk rules for a SaaS product (customer account records: account, plan, seats, renewal_at), tracking nrr, activation_rate, support_tickets and watching churn signal / seat waste. Use when a SaaS product team needs this audit done from exported records. Offline, approval-gated, never invents missing data.
+description: Saas Product Audit — audit records against required fields and risk rules for a SaaS product (customer account records: account, plan, seats, renewal_at), tracking nrr, activation_rate, support_tickets and watching churn signal / seat waste. Use when a SaaS product team needs this audit done from exported records with explained, approval-gated output. Offline, stdlib only, never invents missing data.
 ---
 
 # Saas Product Audit
 
-## Workflow
-1. Confirm the export source and lawful basis; required fields: account, plan, seats, renewal_at.
-2. Run `python3 scripts/tool.py examples/input.json` on the real export (same JSON shape).
-3. Review output with a human: every finding/score/plan step is explained; missing stays blank.
-4. Approve next actions explicitly — this skill never sends, publishes or spends by itself.
-5. Feed outcomes back (replies, corrections, opt-outs) before the next run.
+Renewal is decided months early: low activation, unused seats and rising tickets on an account approaching renewal is churn already in motion. This skill audit records against required fields and risk rules: findings with severity, evidence and next action per record.
 
-## Domain rules
-- Entity: customer account. Metrics: nrr, activation_rate, support_tickets.
-- Risks watched: churn signal; seat waste.
-- Detail: [references/method.md](references/method.md).
+## When to use
+- You have an export of customer account records (JSON list, or
+  `{"records": [...], "compare_records": [...]}`) and need a audit a human
+  can review line by line before acting.
+- Do not use it to send, publish, charge or message anyone: output is a
+  review artefact, and every external step needs explicit human approval.
+
+## Workflow
+1. Confirm the export source and lawful basis. Required fields:
+   account, plan, seats, renewal_at. Metrics read when present:
+   nrr, activation_rate, support_tickets.
+2. Run `python3 scripts/tool.py examples/input.json` to see the shape, then
+   run it on the real export (same JSON shape). Edge behaviour:
+   `examples/edge.json`.
+3. Review with a human: severities/scores/buckets are explained from the
+   SaaS product rules in `scripts/domain.py`; missing stays blank.
+4. Approve next actions explicitly. Feed outcomes (corrections, replies,
+   opt-outs) back before the next run so thresholds stay honest.
+
+## Domain rules (SaaS product)
+- `plan_vocabulary`: plan must be trial/starter/growth/enterprise.
+- `renewal_format`: renewal_at must be YYYY-MM-DD so renewals sort by urgency.
+- `seats_sanity`: seats must be a positive whole number on a named account.
+- `seat_utilisation`: active seats below half of purchased seats is paid-for waste at renewal.
+- `nrr_band`: net revenue retention below breach means the account is shrinking.
+- `activation_band`: activation below breach means users never reached first value.
+- `ticket_pressure`: support tickets beyond breach signal a struggling account.
+- `renewal_proximity`: renewal inside watch days with weak activation needs a save play.
+- Thresholds live in `config.json` / `scripts/domain.py` (`THRESHOLDS`);
+  tune them per business, then re-run the tests.
+- Method detail: [references/method.md](references/method.md);
+  field definitions: [references/field-guide.md](references/field-guide.md).
+
+## Failure modes
+- Non-object rows, wrong types and blank fields are reported per record,
+  never crashed on and never silently repaired.
+- Invalid JSON or a wrong top-level shape exits with code 2 and an error.
+- Duplicate `account` values are surfaced, because they double-count.
+- Rates given as percents (>1) are normalised where the domain pack says so;
+  ambiguous values stay visible in the output for a human to judge.
 
 ## Guardrails
 - No invented facts, prices, clients or metrics. No secrets/payment data.
 - Personal data stays local; external actions need human approval.
+- Quality gate: 8+ files, 300+ lines, domain pack + engine modules,
+  normal/edge examples, normal/edge/invalid tests — see README.
 
 ## License
 Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.

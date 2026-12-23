@@ -1,36 +1,64 @@
 {
   "records": [
     {
-      "account": "sample-account",
-      "plan": "sample-plan",
-      "seats": "sample-seats",
-      "renewal_at": "2026-12-23",
-      "nrr": 10,
-      "activation_rate": 10,
-      "support_tickets": 10,
-      "notes": "customer account review 3 items, watch churn signal"
+      "account": "acme-retail",
+      "plan": "growth",
+      "seats": 40,
+      "active_seats": 36,
+      "renewal_at": "2027-04-15",
+      "days_to_renewal": 120,
+      "nrr": 1.12,
+      "activation_rate": 0.82,
+      "support_tickets": 2,
+      "notes": "expanded to second warehouse, 36 of 40 seats active"
     },
     {
-      "account": "sample-2",
-      "plan": "sample-plan",
-      "seats": "sample-seats",
-      "renewal_at": "2026-12-23",
-      "nrr": 10,
-      "activation_rate": 10,
-      "support_tickets": 10,
-      "notes": "customer account review 3 items, watch churn signal"
+      "account": "beta-logistics",
+      "plan": "enterprise",
+      "seats": 120,
+      "active_seats": 38,
+      "renewal_at": "2027-01-10",
+      "days_to_renewal": 18,
+      "nrr": 0.82,
+      "activation_rate": 0.31,
+      "support_tickets": 23,
+      "notes": "churn signal from sponsor, seat waste across depots"
+    },
+    {
+      "account": "gamma-clinics",
+      "plan": "starter",
+      "seats": 15,
+      "active_seats": 6,
+      "renewal_at": "2027-02-01",
+      "days_to_renewal": 40,
+      "nrr": 0.96,
+      "activation_rate": 0.52,
+      "support_tickets": 8,
+      "notes": "onboarding session booked for clinic admins"
     }
   ],
   "compare_records": [
     {
-      "account": "sample-account",
-      "plan": "sample-plan",
-      "seats": "sample-seats",
-      "renewal_at": "2026-12-23",
-      "nrr": 10,
-      "activation_rate": 10,
-      "support_tickets": 10,
-      "notes": "customer account review 3 items, watch churn signal"
+      "account": "acme-retail",
+      "plan": "growth",
+      "seats": 35,
+      "active_seats": 33,
+      "renewal_at": "2027-04-15",
+      "days_to_renewal": 150,
+      "nrr": 1.08,
+      "activation_rate": 0.8,
+      "support_tickets": 3
+    },
+    {
+      "account": "delta-foods",
+      "plan": "starter",
+      "seats": 10,
+      "active_seats": 9,
+      "renewal_at": "2027-05-01",
+      "days_to_renewal": 140,
+      "nrr": 1.0,
+      "activation_rate": 0.75,
+      "support_tickets": 1
     }
   ]
 }
